@@ -1,0 +1,941 @@
+{
+  "overview": {
+    "total_shipments": 10194,
+    "unique_base_orders": 5111,
+    "unique_customers": 5044,
+    "date_range_true": [
+      "2021-01-03",
+      "2024-12-30"
+    ],
+    "date_range_raw_order": [
+      "2024-01-02",
+      "2025-12-31"
+    ],
+    "date_range_raw_ship": [
+      "2026-06-30",
+      "2030-06-28"
+    ],
+    "raw_mean_lead_time": 1320.84,
+    "raw_min_lead_time": 904,
+    "raw_max_lead_time": 1642,
+    "mean_lead_time": 3.962,
+    "median_lead_time": 4.0,
+    "std_lead_time": 1.744,
+    "iqr_lead_time": 2.0,
+    "min_lead_time": 0,
+    "max_lead_time": 11,
+    "delay_rate_gt_5d_pct": 18.04,
+    "delay_rate_gt_4d_pct": 39.99,
+    "mode_sla_breach_pct": 32.41,
+    "total_sales": 141783.63,
+    "total_gross_profit": 93442.8,
+    "total_cost": 48340.83,
+    "overall_margin_pct": 65.91,
+    "total_units": 38654,
+    "us_shipments": 9994,
+    "canada_shipments": 200
+  },
+  "ship_modes": [
+    {
+      "ship_mode": "Same Day",
+      "tier": "Expedited",
+      "shipments": 547,
+      "share_pct": 5.37,
+      "mean_lead": 0.044,
+      "median_lead": 0.0,
+      "std_lead": 0.205,
+      "min_lead": 0,
+      "max_lead": 1,
+      "sla_target": 0,
+      "sla_breach_pct": 4.39,
+      "delay_gt_5d_pct": 0.0,
+      "avg_sales_per_line": 13.0,
+      "total_sales": 7113.67,
+      "margin_pct": 66.08
+    },
+    {
+      "ship_mode": "First Class",
+      "tier": "Expedited",
+      "shipments": 1548,
+      "share_pct": 15.19,
+      "mean_lead": 2.182,
+      "median_lead": 2.0,
+      "std_lead": 0.771,
+      "min_lead": 1,
+      "max_lead": 4,
+      "sla_target": 2,
+      "sla_breach_pct": 40.37,
+      "delay_gt_5d_pct": 0.0,
+      "avg_sales_per_line": 13.77,
+      "total_sales": 21319.39,
+      "margin_pct": 65.72
+    },
+    {
+      "ship_mode": "Second Class",
+      "tier": "Expedited",
+      "shipments": 1979,
+      "share_pct": 19.41,
+      "mean_lead": 3.237,
+      "median_lead": 3.0,
+      "std_lead": 1.192,
+      "min_lead": 1,
+      "max_lead": 5,
+      "sla_target": 3,
+      "sla_breach_pct": 41.23,
+      "delay_gt_5d_pct": 0.0,
+      "avg_sales_per_line": 14.08,
+      "total_sales": 27860.22,
+      "margin_pct": 65.71
+    },
+    {
+      "ship_mode": "Standard Class",
+      "tier": "Standard",
+      "shipments": 6120,
+      "share_pct": 60.04,
+      "mean_lead": 4.996,
+      "median_lead": 5.0,
+      "std_lead": 1.02,
+      "min_lead": 3,
+      "max_lead": 11,
+      "sla_target": 5,
+      "sla_breach_pct": 30.05,
+      "delay_gt_5d_pct": 30.05,
+      "avg_sales_per_line": 13.97,
+      "total_sales": 85490.35,
+      "margin_pct": 66.0
+    }
+  ],
+  "tier_comparison": {
+    "Expedited": {
+      "shipments": 4074,
+      "share_pct": 39.96,
+      "mean_lead": 2.408,
+      "std_lead": 1.423,
+      "median_lead": 2.0,
+      "delay_gt_5d_pct": 0.0,
+      "margin_pct": 65.76
+    },
+    "Standard": {
+      "shipments": 6120,
+      "share_pct": 60.04,
+      "mean_lead": 4.996,
+      "std_lead": 1.02,
+      "median_lead": 5.0,
+      "delay_gt_5d_pct": 30.05,
+      "margin_pct": 66.0
+    },
+    "welch_t": 100.22,
+    "welch_p": 0.0,
+    "mean_days_saved_by_expedited": 2.589
+  },
+  "factories": [
+    {
+      "factory": "The Other Factory",
+      "shipments": 100,
+      "share_pct": 0.98,
+      "mean_lead": 3.69,
+      "std_lead": 1.751,
+      "mean_residual": -0.1119,
+      "standard_share_pct": 55.0,
+      "delay_gt_5d_pct": 16.0,
+      "avg_distance_miles": 1000.0,
+      "total_sales": 1282.25,
+      "total_profit": 152.25,
+      "margin_pct": 11.87
+    },
+    {
+      "factory": "Secret Factory",
+      "shipments": 217,
+      "share_pct": 2.13,
+      "mean_lead": 3.71,
+      "std_lead": 1.651,
+      "mean_residual": -0.0776,
+      "standard_share_pct": 53.46,
+      "delay_gt_5d_pct": 12.44,
+      "avg_distance_miles": 870.1,
+      "total_sales": 8587.5,
+      "total_profit": 4344.7,
+      "margin_pct": 50.59
+    },
+    {
+      "factory": "Lot's O' Nuts",
+      "shipments": 5692,
+      "share_pct": 55.84,
+      "mean_lead": 3.938,
+      "std_lead": 1.749,
+      "mean_residual": -0.0066,
+      "standard_share_pct": 59.33,
+      "delay_gt_5d_pct": 17.71,
+      "avg_distance_miles": 1313.3,
+      "total_sales": 76340.15,
+      "total_profit": 52771.05,
+      "margin_pct": 69.13
+    },
+    {
+      "factory": "Wicked Choccy's",
+      "shipments": 4152,
+      "share_pct": 40.73,
+      "mean_lead": 4.011,
+      "std_lead": 1.742,
+      "mean_residual": 0.0148,
+      "standard_share_pct": 61.39,
+      "delay_gt_5d_pct": 18.76,
+      "avg_distance_miles": 1165.9,
+      "total_sales": 55352.75,
+      "total_profit": 36053.57,
+      "margin_pct": 65.13
+    },
+    {
+      "factory": "Sugar Shack",
+      "shipments": 33,
+      "share_pct": 0.32,
+      "mean_lead": 4.364,
+      "std_lead": 1.558,
+      "mean_residual": 0.1249,
+      "standard_share_pct": 69.7,
+      "delay_gt_5d_pct": 27.27,
+      "avg_distance_miles": 1098.7,
+      "total_sales": 220.98,
+      "total_profit": 121.23,
+      "margin_pct": 54.86
+    }
+  ],
+  "regions": [
+    {
+      "region": "Atlantic",
+      "shipments": 2986,
+      "share_pct": 29.29,
+      "mean_lead": 3.913,
+      "std_lead": 1.727,
+      "mean_residual": -0.0298,
+      "standard_share_pct": 59.71,
+      "delay_gt_5d_pct": 16.98,
+      "avg_distance_miles": 1458.0,
+      "total_sales": 41197.24
+    },
+    {
+      "region": "Pacific",
+      "shipments": 3253,
+      "share_pct": 31.91,
+      "mean_lead": 3.942,
+      "std_lead": 1.801,
+      "mean_residual": 0.0174,
+      "standard_share_pct": 58.9,
+      "delay_gt_5d_pct": 18.57,
+      "avg_distance_miles": 1272.0,
+      "total_sales": 46301.53
+    },
+    {
+      "region": "Gulf",
+      "shipments": 1620,
+      "share_pct": 15.89,
+      "mean_lead": 3.959,
+      "std_lead": 1.738,
+      "mean_residual": -0.0197,
+      "standard_share_pct": 60.12,
+      "delay_gt_5d_pct": 17.53,
+      "avg_distance_miles": 1090.4,
+      "total_sales": 22247.26
+    },
+    {
+      "region": "Interior",
+      "shipments": 2335,
+      "share_pct": 22.91,
+      "mean_lead": 4.054,
+      "std_lead": 1.687,
+      "mean_residual": 0.0275,
+      "standard_share_pct": 61.97,
+      "delay_gt_5d_pct": 19.01,
+      "avg_distance_miles": 1020.6,
+      "total_sales": 32037.6
+    }
+  ],
+  "hypothesis_tests": {
+    "all_shipments": {
+      "Ship Mode": {
+        "anova_F": 7012.395,
+        "anova_p": 0.0,
+        "kruskal_H": 6118.671,
+        "kruskal_p": 0.0,
+        "eta_squared": 0.67368
+      },
+      "Factory": {
+        "anova_F": 3.252,
+        "anova_p": 0.011276604927727652,
+        "kruskal_H": 16.13,
+        "kruskal_p": 0.0028495047156450607,
+        "eta_squared": 0.00127
+      },
+      "Region": {
+        "anova_F": 3.106,
+        "anova_p": 0.025409531381395116,
+        "kruskal_H": 10.562,
+        "kruskal_p": 0.014344007123502126,
+        "eta_squared": 0.00091
+      },
+      "Division": {
+        "anova_F": 3.694,
+        "anova_p": 0.0249161416316729,
+        "kruskal_H": 9.909,
+        "kruskal_p": 0.007050406677440827,
+        "eta_squared": 0.00072
+      },
+      "Country/Region": {
+        "anova_F": 1.375,
+        "anova_p": 0.24106645570348093,
+        "kruskal_H": 0.12,
+        "kruskal_p": 0.7291376172425492,
+        "eta_squared": 0.00013
+      },
+      "State/Province": {
+        "anova_F": 3.934,
+        "anova_p": 1.0167808221456125e-21,
+        "kruskal_H": 240.253,
+        "kruskal_p": 4.890431178340115e-24,
+        "eta_squared": 0.02202
+      },
+      "Order_DayOfWeek": {
+        "anova_F": 3.074,
+        "anova_p": 0.005237359781092012,
+        "kruskal_H": 19.548,
+        "kruskal_p": 0.0033314431066701487,
+        "eta_squared": 0.00181
+      }
+    },
+    "standard_class_only": {
+      "Factory": {
+        "anova_F": 1.031,
+        "anova_p": 0.38963484669425347,
+        "kruskal_H": 4.536,
+        "kruskal_p": 0.33825351852759544,
+        "eta_squared": 0.00067
+      },
+      "Region": {
+        "anova_F": 4.209,
+        "anova_p": 0.005546080310140879,
+        "kruskal_H": 11.647,
+        "kruskal_p": 0.008695699196828563,
+        "eta_squared": 0.00206
+      },
+      "Division": {
+        "anova_F": 1.78,
+        "anova_p": 0.16866014747699698,
+        "kruskal_H": 3.765,
+        "kruskal_p": 0.15218078261211349,
+        "eta_squared": 0.00058
+      },
+      "Country/Region": {
+        "anova_F": 32.354,
+        "anova_p": 1.3445689102368134e-08,
+        "kruskal_H": 35.205,
+        "kruskal_p": 2.9671832150729036e-09,
+        "eta_squared": 0.00526
+      },
+      "State/Province": {
+        "anova_F": 4.949,
+        "anova_p": 4.008952802918147e-31,
+        "kruskal_H": 249.038,
+        "kruskal_p": 1.6365846570727653e-25,
+        "eta_squared": 0.04521
+      },
+      "Order_DayOfWeek": {
+        "anova_F": 0.468,
+        "anova_p": 0.8323255834960079,
+        "kruskal_H": 5.201,
+        "kruskal_p": 0.5182906475678593,
+        "eta_squared": 0.00046
+      }
+    }
+  },
+  "ols_variance_decomp": {
+    "r_squared": 0.6863,
+    "adj_r_squared": 0.6837,
+    "factors": {
+      "C(Ship_Mode)": {
+        "sum_sq": 20332.81,
+        "pct_total_variance": 65.577,
+        "F": 7044.171,
+        "p_value": 0.0
+      },
+      "C(State)": {
+        "sum_sq": 342.2,
+        "pct_total_variance": 1.104,
+        "F": 6.132,
+        "p_value": 1.99773677482812e-43
+      },
+      "C(Factory)": {
+        "sum_sq": 4.73,
+        "pct_total_variance": 0.015,
+        "F": 1.228,
+        "p_value": 0.2965582905459405
+      },
+      "C(Order_Month_Cat)": {
+        "sum_sq": 39.13,
+        "pct_total_variance": 0.126,
+        "F": 3.697,
+        "p_value": 2.8135974657311525e-05
+      },
+      "C(Order_DayOfWeek)": {
+        "sum_sq": 2.7,
+        "pct_total_variance": 0.009,
+        "F": 0.468,
+        "p_value": 0.8324734906890325
+      },
+      "Distance_Miles": {
+        "sum_sq": 0.01,
+        "pct_total_variance": 0.0,
+        "F": 0.008,
+        "p_value": 0.929083714098196
+      },
+      "Residual": {
+        "sum_sq": 9727.41,
+        "pct_total_variance": 31.373,
+        "F": null,
+        "p_value": null
+      }
+    }
+  },
+  "distance_correlation": {
+    "overall_r": 0.0058,
+    "overall_p": 0.5549165298945131,
+    "residual_r": 0.0042,
+    "residual_p": 0.6723780317342966,
+    "standard_class_r": -0.0011,
+    "standard_class_p": 0.9285458268814244
+  },
+  "reliable_routes_count": 58,
+  "top_10_routes_n30": [
+    {
+      "Route_State": "Lot's O' Nuts \u2192 Rhode Island",
+      "Shipments": 30,
+      "Avg_Lead_Time": 3.2,
+      "Std_Lead_Time": 1.883,
+      "Avg_Residual": -0.12,
+      "Standard_Share_Pct": 26.667,
+      "Distance_Miles": 2272.7,
+      "Efficiency_Score": 58.26
+    },
+    {
+      "Route_State": "Lot's O' Nuts \u2192 Ohio",
+      "Shipments": 262,
+      "Avg_Lead_Time": 3.447,
+      "Std_Lead_Time": 1.901,
+      "Avg_Residual": -0.038,
+      "Standard_Share_Pct": 48.092,
+      "Distance_Miles": 1680.8,
+      "Efficiency_Score": 55.04
+    },
+    {
+      "Route_State": "Wicked Choccy's \u2192 Ohio",
+      "Shipments": 189,
+      "Avg_Lead_Time": 3.466,
+      "Std_Lead_Time": 1.844,
+      "Avg_Residual": -0.115,
+      "Standard_Share_Pct": 49.206,
+      "Distance_Miles": 581.9,
+      "Efficiency_Score": 54.8
+    },
+    {
+      "Route_State": "Wicked Choccy's \u2192 Ontario",
+      "Shipments": 30,
+      "Avg_Lead_Time": 3.533,
+      "Std_Lead_Time": 0.973,
+      "Avg_Residual": -1.229,
+      "Standard_Share_Pct": 86.667,
+      "Distance_Miles": 1342.4,
+      "Efficiency_Score": 53.91
+    },
+    {
+      "Route_State": "Lot's O' Nuts \u2192 Connecticut",
+      "Shipments": 47,
+      "Avg_Lead_Time": 3.574,
+      "Std_Lead_Time": 1.975,
+      "Avg_Residual": 0.07,
+      "Standard_Share_Pct": 51.064,
+      "Distance_Miles": 2208.3,
+      "Efficiency_Score": 53.38
+    },
+    {
+      "Route_State": "Wicked Choccy's \u2192 Colorado",
+      "Shipments": 70,
+      "Avg_Lead_Time": 3.6,
+      "Std_Lead_Time": 1.387,
+      "Avg_Residual": -0.3,
+      "Standard_Share_Pct": 60.0,
+      "Distance_Miles": 1439.1,
+      "Efficiency_Score": 53.04
+    },
+    {
+      "Route_State": "Lot's O' Nuts \u2192 Massachusetts",
+      "Shipments": 76,
+      "Avg_Lead_Time": 3.632,
+      "Std_Lead_Time": 1.607,
+      "Avg_Residual": -0.146,
+      "Standard_Share_Pct": 51.316,
+      "Distance_Miles": 2273.5,
+      "Efficiency_Score": 52.63
+    },
+    {
+      "Route_State": "Wicked Choccy's \u2192 Connecticut",
+      "Shipments": 31,
+      "Avg_Lead_Time": 3.645,
+      "Std_Lead_Time": 2.274,
+      "Avg_Residual": 0.185,
+      "Standard_Share_Pct": 51.613,
+      "Distance_Miles": 802.3,
+      "Efficiency_Score": 52.45
+    },
+    {
+      "Route_State": "Secret Factory \u2192 California",
+      "Shipments": 31,
+      "Avg_Lead_Time": 3.677,
+      "Std_Lead_Time": 1.72,
+      "Avg_Residual": -0.035,
+      "Standard_Share_Pct": 48.387,
+      "Distance_Miles": 1602.7,
+      "Efficiency_Score": 52.03
+    },
+    {
+      "Route_State": "Lot's O' Nuts \u2192 Colorado",
+      "Shipments": 103,
+      "Avg_Lead_Time": 3.767,
+      "Std_Lead_Time": 1.75,
+      "Avg_Residual": -0.085,
+      "Standard_Share_Pct": 52.427,
+      "Distance_Miles": 558.7,
+      "Efficiency_Score": 50.87
+    }
+  ],
+  "bottom_10_routes_n30": [
+    {
+      "Route_State": "Wicked Choccy's \u2192 Indiana",
+      "Shipments": 54,
+      "Avg_Lead_Time": 4.593,
+      "Std_Lead_Time": 1.486,
+      "Avg_Residual": 0.209,
+      "Standard_Share_Pct": 74.074,
+      "Distance_Miles": 609.7,
+      "Efficiency_Score": 40.1
+    },
+    {
+      "Route_State": "Lot's O' Nuts \u2192 Minnesota",
+      "Shipments": 43,
+      "Avg_Lead_Time": 4.581,
+      "Std_Lead_Time": 1.295,
+      "Avg_Residual": 0.01,
+      "Standard_Share_Pct": 81.395,
+      "Distance_Miles": 1297.0,
+      "Efficiency_Score": 40.24
+    },
+    {
+      "Route_State": "Lot's O' Nuts \u2192 Oklahoma",
+      "Shipments": 41,
+      "Avg_Lead_Time": 4.561,
+      "Std_Lead_Time": 2.001,
+      "Avg_Residual": 0.494,
+      "Standard_Share_Pct": 70.732,
+      "Distance_Miles": 866.9,
+      "Efficiency_Score": 40.51
+    },
+    {
+      "Route_State": "Lot's O' Nuts \u2192 Alabama",
+      "Shipments": 34,
+      "Avg_Lead_Time": 4.559,
+      "Std_Lead_Time": 1.58,
+      "Avg_Residual": 0.307,
+      "Standard_Share_Pct": 64.706,
+      "Distance_Miles": 1446.5,
+      "Efficiency_Score": 40.54
+    },
+    {
+      "Route_State": "Lot's O' Nuts \u2192 New Jersey",
+      "Shipments": 65,
+      "Avg_Lead_Time": 4.508,
+      "Std_Lead_Time": 1.562,
+      "Avg_Residual": 0.155,
+      "Standard_Share_Pct": 70.769,
+      "Distance_Miles": 2112.3,
+      "Efficiency_Score": 41.2
+    },
+    {
+      "Route_State": "Wicked Choccy's \u2192 Tennessee",
+      "Shipments": 67,
+      "Avg_Lead_Time": 4.493,
+      "Std_Lead_Time": 1.284,
+      "Avg_Residual": -0.026,
+      "Standard_Share_Pct": 79.104,
+      "Distance_Miles": 409.3,
+      "Efficiency_Score": 41.4
+    },
+    {
+      "Route_State": "Wicked Choccy's \u2192 Delaware",
+      "Shipments": 49,
+      "Avg_Lead_Time": 4.449,
+      "Std_Lead_Time": 1.515,
+      "Avg_Residual": 0.271,
+      "Standard_Share_Pct": 63.265,
+      "Distance_Miles": 590.0,
+      "Efficiency_Score": 41.97
+    },
+    {
+      "Route_State": "Wicked Choccy's \u2192 Oregon",
+      "Shipments": 43,
+      "Avg_Lead_Time": 4.419,
+      "Std_Lead_Time": 1.592,
+      "Avg_Residual": 0.15,
+      "Standard_Share_Pct": 69.767,
+      "Distance_Miles": 2353.9,
+      "Efficiency_Score": 42.37
+    },
+    {
+      "Route_State": "Wicked Choccy's \u2192 Minnesota",
+      "Shipments": 45,
+      "Avg_Lead_Time": 4.378,
+      "Std_Lead_Time": 1.969,
+      "Avg_Residual": 0.51,
+      "Standard_Share_Pct": 60.0,
+      "Distance_Miles": 1163.1,
+      "Efficiency_Score": 42.9
+    },
+    {
+      "Route_State": "Lot's O' Nuts \u2192 Oregon",
+      "Shipments": 77,
+      "Avg_Lead_Time": 4.377,
+      "Std_Lead_Time": 1.573,
+      "Avg_Residual": 0.12,
+      "Standard_Share_Pct": 68.831,
+      "Distance_Miles": 978.4,
+      "Efficiency_Score": 42.91
+    }
+  ],
+  "top_5_adjusted_routes": [
+    {
+      "Route_State": "Wicked Choccy's \u2192 Ontario",
+      "Shipments": 30,
+      "Avg_Lead_Time": 3.533,
+      "Avg_Residual": -1.229,
+      "Standard_Share_Pct": 86.667,
+      "Adjusted_Efficiency_Score": 83.55
+    },
+    {
+      "Route_State": "Wicked Choccy's \u2192 Colorado",
+      "Shipments": 70,
+      "Avg_Lead_Time": 3.6,
+      "Avg_Residual": -0.3,
+      "Standard_Share_Pct": 60.0,
+      "Adjusted_Efficiency_Score": 63.64
+    },
+    {
+      "Route_State": "Lot's O' Nuts \u2192 Pennsylvania",
+      "Shipments": 331,
+      "Avg_Lead_Time": 3.852,
+      "Avg_Residual": -0.249,
+      "Standard_Share_Pct": 63.444,
+      "Adjusted_Efficiency_Score": 62.56
+    },
+    {
+      "Route_State": "Lot's O' Nuts \u2192 Wisconsin",
+      "Shipments": 58,
+      "Avg_Lead_Time": 3.81,
+      "Avg_Residual": -0.189,
+      "Standard_Share_Pct": 67.241,
+      "Adjusted_Efficiency_Score": 61.26
+    },
+    {
+      "Route_State": "Lot's O' Nuts \u2192 Massachusetts",
+      "Shipments": 76,
+      "Avg_Lead_Time": 3.632,
+      "Avg_Residual": -0.146,
+      "Standard_Share_Pct": 51.316,
+      "Adjusted_Efficiency_Score": 60.35
+    }
+  ],
+  "bottom_5_adjusted_routes": [
+    {
+      "Route_State": "Wicked Choccy's \u2192 Minnesota",
+      "Shipments": 45,
+      "Avg_Lead_Time": 4.378,
+      "Avg_Residual": 0.51,
+      "Standard_Share_Pct": 60.0,
+      "Adjusted_Efficiency_Score": 46.3
+    },
+    {
+      "Route_State": "Lot's O' Nuts \u2192 Oklahoma",
+      "Shipments": 41,
+      "Avg_Lead_Time": 4.561,
+      "Avg_Residual": 0.494,
+      "Standard_Share_Pct": 70.732,
+      "Adjusted_Efficiency_Score": 46.64
+    },
+    {
+      "Route_State": "Lot's O' Nuts \u2192 Missouri",
+      "Shipments": 36,
+      "Avg_Lead_Time": 4.111,
+      "Avg_Residual": 0.357,
+      "Standard_Share_Pct": 44.444,
+      "Adjusted_Efficiency_Score": 49.56
+    },
+    {
+      "Route_State": "Lot's O' Nuts \u2192 Alabama",
+      "Shipments": 34,
+      "Avg_Lead_Time": 4.559,
+      "Avg_Residual": 0.307,
+      "Standard_Share_Pct": 64.706,
+      "Adjusted_Efficiency_Score": 50.63
+    },
+    {
+      "Route_State": "Wicked Choccy's \u2192 Delaware",
+      "Shipments": 49,
+      "Avg_Lead_Time": 4.449,
+      "Avg_Residual": 0.271,
+      "Standard_Share_Pct": 63.265,
+      "Adjusted_Efficiency_Score": 51.41
+    }
+  ],
+  "critical_bottleneck_states": [
+    {
+      "State/Province": "New York",
+      "Country/Region": "United States",
+      "Region": "Atlantic",
+      "Shipments": 1128,
+      "Avg_Lead_Time": 4.056,
+      "Avg_Residual": 0.104,
+      "Delay_Rate_5d_Pct": 20.745,
+      "Standard_Share_Pct": 60.106,
+      "Total_Sales": 15541.03
+    },
+    {
+      "State/Province": "Illinois",
+      "Country/Region": "United States",
+      "Region": "Interior",
+      "Shipments": 492,
+      "Avg_Lead_Time": 4.122,
+      "Avg_Residual": 0.142,
+      "Delay_Rate_5d_Pct": 17.276,
+      "Standard_Share_Pct": 59.959,
+      "Total_Sales": 6898.96
+    },
+    {
+      "State/Province": "Michigan",
+      "Country/Region": "United States",
+      "Region": "Interior",
+      "Shipments": 255,
+      "Avg_Lead_Time": 4.098,
+      "Avg_Residual": 0.014,
+      "Delay_Rate_5d_Pct": 29.412,
+      "Standard_Share_Pct": 65.882,
+      "Total_Sales": 3331.0
+    },
+    {
+      "State/Province": "Arizona",
+      "Country/Region": "United States",
+      "Region": "Pacific",
+      "Shipments": 224,
+      "Avg_Lead_Time": 4.071,
+      "Avg_Residual": 0.168,
+      "Delay_Rate_5d_Pct": 22.768,
+      "Standard_Share_Pct": 62.054,
+      "Total_Sales": 3587.55
+    },
+    {
+      "State/Province": "Tennessee",
+      "Country/Region": "United States",
+      "Region": "Gulf",
+      "Shipments": 183,
+      "Avg_Lead_Time": 4.372,
+      "Avg_Residual": 0.008,
+      "Delay_Rate_5d_Pct": 19.672,
+      "Standard_Share_Pct": 73.224,
+      "Total_Sales": 2383.56
+    },
+    {
+      "State/Province": "Indiana",
+      "Country/Region": "United States",
+      "Region": "Interior",
+      "Shipments": 149,
+      "Avg_Lead_Time": 4.336,
+      "Avg_Residual": 0.154,
+      "Delay_Rate_5d_Pct": 23.49,
+      "Standard_Share_Pct": 63.758,
+      "Total_Sales": 2002.78
+    },
+    {
+      "State/Province": "New Jersey",
+      "Country/Region": "United States",
+      "Region": "Atlantic",
+      "Shipments": 130,
+      "Avg_Lead_Time": 4.423,
+      "Avg_Residual": 0.093,
+      "Delay_Rate_5d_Pct": 29.231,
+      "Standard_Share_Pct": 70.0,
+      "Total_Sales": 1578.35
+    },
+    {
+      "State/Province": "Oregon",
+      "Country/Region": "United States",
+      "Region": "Pacific",
+      "Shipments": 124,
+      "Avg_Lead_Time": 4.331,
+      "Avg_Residual": 0.12,
+      "Delay_Rate_5d_Pct": 30.645,
+      "Standard_Share_Pct": 66.935,
+      "Total_Sales": 1920.15
+    },
+    {
+      "State/Province": "Delaware",
+      "Country/Region": "United States",
+      "Region": "Atlantic",
+      "Shipments": 96,
+      "Avg_Lead_Time": 4.271,
+      "Avg_Residual": 0.198,
+      "Delay_Rate_5d_Pct": 30.208,
+      "Standard_Share_Pct": 62.5,
+      "Total_Sales": 1323.59
+    },
+    {
+      "State/Province": "Minnesota",
+      "Country/Region": "United States",
+      "Region": "Interior",
+      "Shipments": 89,
+      "Avg_Lead_Time": 4.483,
+      "Avg_Residual": 0.282,
+      "Delay_Rate_5d_Pct": 24.719,
+      "Standard_Share_Pct": 69.663,
+      "Total_Sales": 1161.46
+    },
+    {
+      "State/Province": "Oklahoma",
+      "Country/Region": "United States",
+      "Region": "Interior",
+      "Shipments": 66,
+      "Avg_Lead_Time": 4.485,
+      "Avg_Residual": 0.413,
+      "Delay_Rate_5d_Pct": 33.333,
+      "Standard_Share_Pct": 71.212,
+      "Total_Sales": 877.65
+    },
+    {
+      "State/Province": "Missouri",
+      "Country/Region": "United States",
+      "Region": "Interior",
+      "Shipments": 66,
+      "Avg_Lead_Time": 4.076,
+      "Avg_Residual": 0.317,
+      "Delay_Rate_5d_Pct": 10.606,
+      "Standard_Share_Pct": 42.424,
+      "Total_Sales": 882.83
+    },
+    {
+      "State/Province": "Alabama",
+      "Country/Region": "United States",
+      "Region": "Gulf",
+      "Shipments": 61,
+      "Avg_Lead_Time": 4.115,
+      "Avg_Residual": 0.134,
+      "Delay_Rate_5d_Pct": 21.311,
+      "Standard_Share_Pct": 54.098,
+      "Total_Sales": 995.11
+    },
+    {
+      "State/Province": "Arkansas",
+      "Country/Region": "United States",
+      "Region": "Gulf",
+      "Shipments": 60,
+      "Avg_Lead_Time": 4.133,
+      "Avg_Residual": 0.064,
+      "Delay_Rate_5d_Pct": 26.667,
+      "Standard_Share_Pct": 63.333,
+      "Total_Sales": 891.94
+    }
+  ],
+  "split_orders": {
+    "total_base_orders": 5111,
+    "single_factory_orders": 3393,
+    "multi_factory_orders": 1718,
+    "multi_factory_pct": 33.61,
+    "three_plus_factory_orders": 121,
+    "multi_factory_sales_share_pct": 56.46,
+    "distribution": {
+      "1": 3393,
+      "2": 1597,
+      "3": 113,
+      "4": 8
+    }
+  },
+  "extreme_outliers": [
+    {
+      "Row ID": 1699,
+      "Order ID": "CA-2021-153623-CHO-SCR-58000",
+      "Order_Date": "2021-11-24",
+      "Ship_Date": "2021-12-05",
+      "Ship Mode": "Standard Class",
+      "Lead_Time_Days": 11,
+      "Factory": "Lot's O' Nuts",
+      "State/Province": "Newfoundland and Labrador",
+      "Product_Name_Clean": "Wonka Bar - Scrumdiddlyumptious"
+    },
+    {
+      "Row ID": 1700,
+      "Order ID": "CA-2021-153623-CHO-SCR-58000",
+      "Order_Date": "2021-11-24",
+      "Ship_Date": "2021-12-05",
+      "Ship Mode": "Standard Class",
+      "Lead_Time_Days": 11,
+      "Factory": "Lot's O' Nuts",
+      "State/Province": "Newfoundland and Labrador",
+      "Product_Name_Clean": "Wonka Bar - Scrumdiddlyumptious"
+    },
+    {
+      "Row ID": 7064,
+      "Order ID": "US-2024-136007-CHO-SCR-58000",
+      "Order_Date": "2024-02-23",
+      "Ship_Date": "2024-03-02",
+      "Ship Mode": "Standard Class",
+      "Lead_Time_Days": 8,
+      "Factory": "Lot's O' Nuts",
+      "State/Province": "Washington",
+      "Product_Name_Clean": "Wonka Bar - Scrumdiddlyumptious"
+    },
+    {
+      "Row ID": 7066,
+      "Order ID": "US-2024-136007-CHO-TRI-54000",
+      "Order_Date": "2024-02-23",
+      "Ship_Date": "2024-03-02",
+      "Ship Mode": "Standard Class",
+      "Lead_Time_Days": 8,
+      "Factory": "Wicked Choccy's",
+      "State/Province": "Washington",
+      "Product_Name_Clean": "Wonka Bar - Triple Dazzle Caramel"
+    }
+  ],
+  "by_year": [
+    {
+      "Order_Year": 2021,
+      "shipments": 2051,
+      "avg_lead": 4.002,
+      "delay_gt_5d_pct": 15.7,
+      "sales": 28953.55
+    },
+    {
+      "Order_Year": 2022,
+      "shipments": 2130,
+      "avg_lead": 4.014,
+      "delay_gt_5d_pct": 17.7,
+      "sales": 29002.65
+    },
+    {
+      "Order_Year": 2023,
+      "shipments": 2634,
+      "avg_lead": 3.953,
+      "delay_gt_5d_pct": 19.438,
+      "sales": 36859.32
+    },
+    {
+      "Order_Year": 2024,
+      "shipments": 3379,
+      "avg_lead": 3.911,
+      "delay_gt_5d_pct": 18.585,
+      "sales": 46968.11
+    }
+  ]
+}

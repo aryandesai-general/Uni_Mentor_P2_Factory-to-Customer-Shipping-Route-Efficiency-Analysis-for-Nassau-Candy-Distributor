@@ -1,0 +1,89 @@
+{
+  "raw_rows": 10194,
+  "raw_columns": 18,
+  "missing_values_total": 0,
+  "exact_duplicate_rows": 0,
+  "duplicate_row_ids": 0,
+  "invalid_order_dates": 0,
+  "invalid_ship_dates": 0,
+  "raw_lead_time_min": 904,
+  "raw_lead_time_mean": 1320.84,
+  "raw_lead_time_max": 1642,
+  "negative_lead_times_after_fix": 0,
+  "same_day_proof": {
+    "total": 547,
+    "exact_0_days": 523,
+    "exact_1_day": 24,
+    "other_days": 0
+  },
+  "date_shift_by_order_year": {
+    "2021": {
+      "count": 2051,
+      "raw_order_years": [
+        2024
+      ],
+      "raw_lead_min": 904,
+      "raw_lead_max": 915,
+      "true_lead_min": 0,
+      "true_lead_max": 11,
+      "true_lead_mean": 4.002
+    },
+    "2022": {
+      "count": 2130,
+      "raw_order_years": [
+        2024
+      ],
+      "raw_lead_min": 1269,
+      "raw_lead_max": 1277,
+      "true_lead_min": 0,
+      "true_lead_max": 7,
+      "true_lead_mean": 4.014
+    },
+    "2023": {
+      "count": 2634,
+      "raw_order_years": [
+        2025
+      ],
+      "raw_lead_min": 1269,
+      "raw_lead_max": 1276,
+      "true_lead_min": 0,
+      "true_lead_max": 7,
+      "true_lead_mean": 3.953
+    },
+    "2024": {
+      "count": 3379,
+      "raw_order_years": [
+        2025
+      ],
+      "raw_lead_min": 1634,
+      "raw_lead_max": 1642,
+      "true_lead_min": 0,
+      "true_lead_max": 8,
+      "true_lead_mean": 3.911
+    }
+  },
+  "unmapped_factories": 0,
+  "division_mismatches": {
+    "count": 6,
+    "details": [
+      {
+        "Product Name": "Fizzy Lifting Drinks",
+        "Division": "Sugar",
+        "Division_Ref": "Other"
+      }
+    ]
+  },
+  "max_accounting_discrepancy": 7.105427357601002e-15,
+  "extreme_outliers_ge_8d": 4,
+  "clean_rows": 10194,
+  "rows_removed": 0,
+  "unique_base_orders": 5111,
+  "unique_line_order_ids": 8549,
+  "unique_customers": 5044,
+  "us_rows": 9994,
+  "canada_rows": 200,
+  "us_states": 49,
+  "canada_provinces": 10,
+  "multi_factory_orders": 1718,
+  "multi_factory_order_pct": 33.61
+}

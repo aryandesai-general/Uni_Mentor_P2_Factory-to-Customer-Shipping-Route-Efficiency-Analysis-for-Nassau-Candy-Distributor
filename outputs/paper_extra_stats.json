@@ -1,0 +1,61 @@
+{
+  "top_factory_combos": {
+    "Lot's O' Nuts": 1978,
+    "Lot's O' Nuts + Wicked Choccy's": 1483,
+    "Wicked Choccy's": 1320,
+    "Lot's O' Nuts + Secret Factory + Wicked Choccy's": 78,
+    "Secret Factory": 55,
+    "Lot's O' Nuts + Secret Factory": 40,
+    "The Other Factory": 28,
+    "Secret Factory + Wicked Choccy's": 27
+  },
+  "std_us_n": 5968,
+  "std_us_mean": 5.008,
+  "std_us_std": 1.012,
+  "std_ca_n": 152,
+  "std_ca_mean": 4.533,
+  "std_ca_std": 1.196,
+  "std_us_ca_welch_t": 4.857,
+  "std_us_ca_welch_p": 2.861095087652294e-06,
+  "versions": {
+    "pandas": "3.0.3",
+    "numpy": "2.4.6",
+    "scipy": "1.18.0",
+    "statsmodels": "0.14.6",
+    "scikit_learn": "1.9.0"
+  },
+  "lead_quantiles_by_mode": {
+    "Same Day": {
+      "p25": 0.0,
+      "p50": 0.0,
+      "p75": 0.0,
+      "min": 0,
+      "max": 1,
+      "mean": 0.044
+    },
+    "First Class": {
+      "p25": 2.0,
+      "p50": 2.0,
+      "p75": 3.0,
+      "min": 1,
+      "max": 4,
+      "mean": 2.182
+    },
+    "Second Class": {
+      "p25": 2.0,
+      "p50": 3.0,
+      "p75": 4.0,
+      "min": 1,
+      "max": 5,
+      "mean": 3.237
+    },
+    "Standard Class": {
+      "p25": 4.0,
+      "p50": 5.0,
+      "p75": 6.0,
+      "min": 3,
+      "max": 11,
+      "mean": 4.996
+    }
+  }
+}
